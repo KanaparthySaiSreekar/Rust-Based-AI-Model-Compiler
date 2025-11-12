@@ -1,0 +1,12 @@
+[package]
+name = "ruml-optimizer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+ruml-core = { workspace = true }
+thiserror = { workspace = true }
+petgraph = { workspace = true }
+tracing = { workspace = true }

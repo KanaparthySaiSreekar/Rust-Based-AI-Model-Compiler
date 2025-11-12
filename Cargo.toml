@@ -1,0 +1,47 @@
+[workspace]
+members = [
+    "crates/ruml-core",
+    "crates/ruml-onnx",
+    "crates/ruml-optimizer",
+    "crates/ruml-codegen",
+    "crates/ruml-backends",
+    "crates/ruml-runtime",
+    "crates/ruml-cli",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+authors = ["Rust AI Model Compiler Contributors"]
+repository = "https://github.com/KanaparthySaiSreekar/Rust-Based-AI-Model-Compiler"
+
+[workspace.dependencies]
+# Core dependencies
+ruml-core = { path = "crates/ruml-core" }
+ruml-onnx = { path = "crates/ruml-onnx" }
+ruml-optimizer = { path = "crates/ruml-optimizer" }
+ruml-codegen = { path = "crates/ruml-codegen" }
+ruml-backends = { path = "crates/ruml-backends" }
+ruml-runtime = { path = "crates/ruml-runtime" }
+
+# External dependencies
+anyhow = "1.0"
+thiserror = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+prost = "0.12"
+petgraph = "0.6"
+ndarray = "0.15"
+rayon = "1.8"
+clap = { version = "4.5", features = ["derive"] }
+tracing = "0.1"
+tracing-subscriber = "0.3"
+once_cell = "1.19"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = true
