@@ -1,0 +1,24 @@
+[package]
+name = "ruml-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "ruml"
+path = "src/main.rs"
+
+[dependencies]
+ruml-core = { workspace = true }
+ruml-onnx = { workspace = true }
+ruml-optimizer = { workspace = true }
+ruml-codegen = { workspace = true }
+ruml-backends = { workspace = true }
+ruml-runtime = { workspace = true }
+
+anyhow = { workspace = true }
+clap = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+serde_json = { workspace = true }

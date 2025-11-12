@@ -1,0 +1,16 @@
+[package]
+name = "ruml-onnx"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+ruml-core = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+prost = { workspace = true }
+serde = { workspace = true }
+
+[build-dependencies]
+prost-build = "0.12"
